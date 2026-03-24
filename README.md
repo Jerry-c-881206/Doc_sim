@@ -82,15 +82,6 @@ Text → Tokenize → TF Vector → Similarity
 
 ------------------------------------------------------------------------
 
-## Error Handling
-
-  Case                 Behavior
-  -------------------- -------------
-  File not found       exit code 1
-  Invalid metric       exit code 2
-  Dimension mismatch   exit code 3
-
-------------------------------------------------------------------------
 # Future Work（未來發展）
 
 為了提升在真實 10-K 資料上的穩定性與可擴展性，未來將進行以下優化：
